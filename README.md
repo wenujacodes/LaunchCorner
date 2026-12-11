@@ -4,7 +4,7 @@
 
 ---
 
-## Why LaunchCorner?
+## Why LaunchCorner
 
 Hot corners are the fastest way to act on macOS — a single flick, no shortcut to remember, no window to find. But the built-in options are limited.
 
